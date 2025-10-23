@@ -1,0 +1,96 @@
+# ------------------------------
+# 🌐 MERN Stack Git Ignore File
+# ------------------------------
+
+# ===== Node.js / Express backend =====
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs
+*.log
+logs/
+debug.log
+error.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+coverage/
+*.lcov
+
+# build artifacts
+dist/
+build/
+
+# MongoDB local database files
+*.ns
+*.bson
+*.wt
+*.json
+*.lock
+dump/
+
+# ------------------------------
+# ⚛️ React Frontend
+# ------------------------------
+frontend/node_modules/
+frontend/.env
+frontend/.env.local
+frontend/.cache/
+frontend/build/
+frontend/dist/
+frontend/.vite/
+frontend/.next/
+
+# React test coverage
+frontend/coverage/
+
+# ------------------------------
+# 💻 VS Code / Editor files
+# ------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+*.tmp
+*.orig
+
+# ------------------------------
+# 🖼️ OS-specific files
+# ------------------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+desktop.ini
+
+# ------------------------------
+# 🚀 Deployment / Temporary files
+# ------------------------------
+*.tgz
+*.tar.gz
+*.zip
+tmp/
+.cache/
+.cache-loader/
+.gitignore~
+
+# ------------------------------
+# 🧩 Optional (if you use uploads)
+# ------------------------------
+uploads/
+public/uploads/
+uploads/temp/
